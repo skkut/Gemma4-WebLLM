@@ -59,6 +59,13 @@ The converted package is published on HuggingFace:
 `mlc-model-manifest.json`, 95 weight shards (~3.1 GB), the tokenizer, the
 compiled wasm and the model card.
 
+The model card (the HF repo's `README.md`) is tracked here as
+[model-card/README.md](model-card/README.md). To update it on the Hub:
+
+```bash
+hf upload skkut/gemma-4-E2B-it-vision-q4f16_1-MLC model-card/README.md README.md
+```
+
 ## Verified
 
 Results on the q4f16_1 build (3.1 GB of tensors, ~3.7 GB VRAM estimate) in
@@ -161,6 +168,7 @@ patches/v087/   mlc-llm source patch for the vision model + adapter
 scripts/        build pipeline, reference-embedding generator, local HTTP server
 smoke-test/     Electron + web-llm page (artifact load, parity, chat checks)
 docs/           build notes and the toolchain write-up
+model-card/     HuggingFace model card (README.md of the published model repo)
 ```
 
 `dist/`, `hf-model/`, `node_modules/` are gitignored.
