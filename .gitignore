@@ -1,0 +1,34 @@
+# ─── Reproducible / heavy inputs ─────────────────────────────────
+# HF source checkpoint (~10 GB)
+hf-model/
+# Build outputs (converted weights, compiled wasm, model package)
+dist/
+# Pinned upstream source clone (local patches live in patches/)
+mlc-llm/
+# Emscripten SDK (3.1.56)
+emsdk/
+
+# ─── Toolchain download artifacts ────────────────────────────────
+*.whl
+*.log
+
+# Model libraries are large build artifacts
+*.wasm
+
+# ─── Python ──────────────────────────────────────────────────────
+__pycache__/
+*.pyc
+
+# ─── Editors / OS ────────────────────────────────────────────────
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# ─── Environment / credentials ───────────────────────────────────
+.env
+.env.*
+*.token
+
+# Node
+node_modules/

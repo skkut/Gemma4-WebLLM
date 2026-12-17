@@ -1,0 +1,10 @@
+{
+  "name": "gemma4-webllm",
+  "private": true,
+  "description": "Build a vision-enabled Gemma 4 E2B model for @mlc-ai/web-llm (mlc-llm patches, conversion scripts, smoke tests)",
+  "license": "Apache-2.0",
+  "devDependencies": {
+    "electron": "^43.8.1",
+    "@mlc-ai/web-llm": "^0.2.89"
+  }
+}

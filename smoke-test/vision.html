@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Gemma 4 E2B (vision) web-llm smoke test</title>
+  <style>
+    body { font-family: system-ui, sans-serif; margin: 2rem; line-height: 1.5; }
+    pre { background: #f4f4f4; padding: 1rem; border-radius: 6px; overflow-x: auto; }
+    .ok { color: #1a7f37; font-weight: 600; }
+    .fail { color: #c62828; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <h1>Gemma 4 E2B vision → web-llm 0.2.89 smoke test</h1>
+  <p>Imports the ESM bundle from <code>node_modules/@mlc-ai/web-llm</code> and
+     loads the locally built model package through its
+     <code>mlc-model-manifest.json</code> (text + audio + image inputs).</p>
+  <pre id="log">initializing…</pre>
+  <script type="module" src="./vision.js"></script>
+</body>
+</html>

@@ -1,0 +1,18 @@
+Gemma4-WebLLM
+Copyright 2026 skkut
+
+This repository contains build scripts, documentation and source patches for
+building a vision-enabled Gemma 4 E2B model for @mlc-ai/web-llm.
+
+The patches under patches/ are modifications of, and quote code from:
+
+  - MLC LLM (https://github.com/mlc-ai/mlc-llm), Apache License 2.0
+  - Apache TVM (https://github.com/apache/tvm), Apache License 2.0
+
+The smoke tests load @mlc-ai/web-llm (https://github.com/mlc-ai/web-llm),
+Apache License 2.0.
+
+The Gemma 4 E2B model weights this tooling converts are published by Google
+(https://huggingface.co/google/gemma-4-E2B-it) under the Gemma Terms of Use.
+"Gemma" and other model names mentioned in the build notes belong to their
+respective owners.
